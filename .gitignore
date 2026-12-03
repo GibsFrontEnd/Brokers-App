@@ -25,3 +25,4 @@ dist-ssr
 # Local environment files
 !.env.example
 config.bat
+.env
